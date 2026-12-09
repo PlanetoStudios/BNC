@@ -1,0 +1,20 @@
+{
+  "name": "Brand New Criminal",
+  "short_name": "BNC",
+  "description": "Jogo 2D de ação em mundo aberto: ajude Caio Visser a virar criminoso em Porto Rubro.",
+  "lang": "pt-BR",
+  "id": "./brand-new-criminal.html",
+  "start_url": "./brand-new-criminal.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#141414",
+  "theme_color": "#ffc21a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

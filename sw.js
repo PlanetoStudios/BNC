@@ -1,10 +1,10 @@
 // Service worker do Brand New Criminal
 // Guarda o jogo no aparelho para abrir rápido e funcionar sem internet.
 // Ao publicar uma versão nova do jogo, troque o número da versão abaixo.
-const VERSAO = 'bnc-v1';
+const VERSAO = 'bnc-v2';
 const ARQUIVOS = [
   './',
-  './brand-new-criminal.html',
+  './index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',

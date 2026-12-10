@@ -4,7 +4,7 @@ Jogo 2D de ação em mundo aberto, inspirado em GTA, todo em português do Brasi
 
 ## Arquivos
 
-- `brand-new-criminal.html`: o jogo inteiro (HTML, CSS e JavaScript em um único arquivo, sem build e sem dependências além das fontes Bungee e Rubik do Google Fonts).
+- `index.html`: o jogo inteiro (HTML, CSS e JavaScript em um único arquivo, sem build e sem dependências além das fontes Bungee e Rubik do Google Fonts).
 - `manifest.json`: manifesto do PWA (tela cheia, cor `#ffc21a`, ícones).
 - `sw.js`: service worker. Guarda o jogo para funcionar offline. **Ao mudar o jogo, troque a constante `VERSAO` (`bnc-v1` → `bnc-v2`...)** para os aparelhos baixarem a atualização.
 - `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`: ícones do app.

@@ -3,7 +3,7 @@
   "short_name": "BNC",
   "description": "Jogo 2D de ação em mundo aberto: ajude Caio Visser a virar criminoso em Porto Rubro.",
   "lang": "pt-BR",
-  "id": "./brand-new-criminal.html",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
